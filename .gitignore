@@ -1,0 +1,8 @@
+# WebStorm configuratie
+.idea/
+
+# Visual Studio Code configuratie
+.vscode/
+
+# macOS specifieke bestanden
+.DS_Store
